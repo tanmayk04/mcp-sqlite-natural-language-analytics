@@ -20,3 +20,34 @@ User → Claude → MCP Server (Python) → SQLite Database
 - Which staff member handled the most encounters?
 - Show patient names along with their visit dates.
 
+## How to run locally
+
+### Prerequisites
+- Python 3.9 or higher
+- Claude Desktop with MCP enabled
+
+### Steps
+1. Clone the repository
+2. Navigate to the project folder
+3. Start the MCP server
+4. Restart Claude Desktop
+5. Restart Claude Desktop
+
+---
+
+### What to do next
+1. Paste this into **README.md**
+2. Save the file
+3. Commit and push
+
+If you want, next I can:
+- help you write a **resume bullet**
+- polish wording for **recruiters**
+- add a **NetSuite / Salesforce extension section**
+
+Just tell me 👍
+
+
+
+
+
