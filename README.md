@@ -45,7 +45,6 @@ If you want, next I can:
 - polish wording for **recruiters**
 - add a **NetSuite / Salesforce extension section**
 
-Just tell me 👍
 
 
 
